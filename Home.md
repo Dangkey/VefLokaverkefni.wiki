@@ -1,0 +1,19 @@
+Vef Lokaverkefni
+
+Index.Html
+Kallar í öll Javascriptinn
+
+main.js
+Aðal javascript file sem við gerðum, það býr til allt scene og kallar í hinar javascriptirnar eins og THREE og OrbitalControls inn í því
+init functionið er aðal function þar sem er búið til alla kassana, gólfið og bakgrunninn. Undir því er function sem heitir createMesh fyrir hringina til að spawna hverjar 3 sec.
+onWindowResize function er svo function sem er notuð með öllu threejs og breytir render eftir stærð á browsernum.
+Svo er animate sem requestar animation frame og kallar í render, 
+Síðast kemur render sem renderar öllu og kveikir á Physics.
+
+OrbitalControls er til að stjórna myndavélini með músinni 
+Three.min.js er library fyrir WEBGL
+PhysiJS og Ammo.js er notað til þess að gera þyngdarafl
+
+
+Næstu skrefinn í verkefninu væru að búa til leik úr þessu þar sem maður notar pointerlockcontrols og notar WASD til að controlla camera, sem maður reynir að komast upp í toppinn 
+ 
