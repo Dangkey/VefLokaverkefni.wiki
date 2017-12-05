@@ -1,11 +1,11 @@
-Vef Lokaverkefni<br>
+### Vef Lokaverkefni<br>
 
 Index.Html<br>
 Kallar í öll Javascriptinn<br>
 
 main.js<br>
-Aðal javascript file sem við gerðum, það býr til allt scene og kallar í hinar javascriptirnar eins og THREE og<br> OrbitalControls inn í því<br>
-init functionið er aðal function þar sem er búið til alla kassana, gólfið og bakgrunninn. Undir því er function sem heitir <br>createMesh fyrir hringina til að spawna hverjar 3 sec.<br>
+Aðal javascript file sem við gerðum, það býr til allt scene og kallar í hinar javascriptirnar eins og THREE og OrbitalControls inn í því<br>
+init functionið er aðal function þar sem er búið til alla kassana, gólfið og bakgrunninn. Undir því er function sem heitir createMesh fyrir hringina til að spawna hverjar 3 sec.<br>
 onWindowResize function er svo function sem er notuð með öllu threejs og breytir render eftir stærð á browsernum.<br>
 Svo er animate sem requestar animation frame og kallar í render, <br>
 Síðast kemur render sem renderar öllu og kveikir á Physics.<br>
