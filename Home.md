@@ -14,6 +14,8 @@ OrbitalControls er til að stjórna myndavélini með músinni
 Three.min.js er library fyrir WEBGL
 PhysiJS og Ammo.js er notað til þess að gera þyngdarafl
 
+Við ætluðum að láta það vera hægt að taka í kassana og henda þeim í aðra kassa en við hættum við það því við náðum ekki að láta það gerast án þess að það kæmu fullt af errors í console. Þessi errors komu af því að kassarnir voru að updateast á hverri millisekúndu og vissi ekki hvar inputið á músinni væri.
+
 
 Næstu skrefinn í verkefninu væru að búa til leik úr þessu þar sem maður notar pointerlockcontrols og notar WASD til að controlla camera, sem maður reynir að komast upp í toppinn 
  
